@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F5EFE4" />
+    <meta
+      name="description"
+      content="Типографика брендбука «Простор»: два шрифта с кириллицей, размер, насыщенность и живой предпросмотр."
+    />
+    <title>Простор — типографика</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Literata:wght@400;700&family=Unbounded:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/typography.css" />
+    <script type="module" src="js/typography.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Простор — на главную">
+          <span class="brand-mark" aria-hidden="true">П</span>
+          <span>Простор</span>
+        </a>
+        <nav class="site-nav" aria-label="Разделы брендбука">
+          <a href="index.html">Бриф</a>
+          <a href="color.html">Цвет</a>
+          <a href="typography.html">Типографика</a>
+          <a href="layouts.html">Макеты</a>
+          <a href="brandbook.html">Брендбук</a>
+        </nav>
+        <div class="header-actions">
+          <button class="btn btn--ghost btn--small" type="button" data-reset>
+            Сбросить демо
+          </button>
+        </div>
+      </div>
+      <div
+        class="notice"
+        id="storage-notice"
+        data-storage-notice
+        role="status"
+        aria-live="polite"
+        hidden
+      ></div>
+    </header>
+
+    <main class="page" id="main" tabindex="-1">
+      <section class="section-head" aria-labelledby="type-title">
+        <div>
+          <p class="eyebrow">03 · Типографика</p>
+          <h1 class="h2" id="type-title">Голос бренда</h1>
+          <p class="lead">
+            Выберите шрифт, размер и насыщенность. Настройки сразу видны в
+            образце и применяются к постеру, карточке для соцсетей и итоговому
+            брендбуку.
+          </p>
+        </div>
+        <p class="muted small type-head-note">
+          Оба шрифта поддерживают кириллицу и загружаются с Google Fonts.
+        </p>
+      </section>
+
+      <section class="section split" aria-labelledby="type-controls-title">
+        <div class="card type-controls">
+          <h2 class="h3" id="type-controls-title">Настройки шрифта</h2>
+
+          <fieldset class="type-fieldset">
+            <legend class="sr-only">Выберите шрифт</legend>
+            <div class="font-grid" id="font-list">
+              <p class="muted">Загрузка шрифтов…</p>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <div class="field-head">
+              <label for="preview-text">Свой текст для пробы</label>
+              <span class="field-counter" id="preview-text-count">0 / 120</span>
+            </div>
+            <textarea
+              id="preview-text"
+              name="previewText"
+              rows="2"
+              maxlength="120"
+              aria-describedby="preview-text-hint"
+            ></textarea>
+            <span class="field-hint" id="preview-text-hint"
+              >Напишите фразу, которая покажет характер выбранного шрифта.</span
+            >
+          </div>
+
+          <div class="field">
+            <div class="field-head">
+              <label for="font-size">Размер заголовка</label>
+              <output class="field-counter" id="font-size-value" for="font-size"
+                >56 px</output
+              >
+            </div>
+            <input
+              id="font-size"
+              name="fontSize"
+              type="range"
+              min="32"
+              max="88"
+              step="2"
+              value="56"
+            />
+            <span class="field-hint"
+              >Размер влияет на заголовки в образце и макетах.</span
+            >
+          </div>
+
+          <fieldset class="field type-fieldset">
+            <legend>Насыщенность</legend>
+            <div class="segmented" id="weight-list">
+              <label>
+                <input type="radio" name="fontWeight" value="400" />
+                <span>Обычная</span>
+              </label>
+              <label>
+                <input type="radio" name="fontWeight" value="700" />
+                <span>Жирная</span>
+              </label>
+            </div>
+            <span class="field-hint"
+              >Доступны два начертания: 400 и 700.</span
+            >
+          </fieldset>
+
+          <p class="sr-only" id="type-status" aria-live="polite"></p>
+        </div>
+
+        <div class="stack">
+          <section class="type-preview" aria-labelledby="specimen-title">
+            <div class="type-preview__top">
+              <h2 class="h3" id="specimen-title">Живой образец</h2>
+              <div class="type-preview__meta">
+                <span id="type-summary-font">Literata</span>
+                <span aria-hidden="true">·</span>
+                <span id="type-summary-size">56 px</span>
+                <span aria-hidden="true">·</span>
+                <span id="type-summary-weight">700</span>
+              </div>
+            </div>
+            <p class="type-preview__text" id="specimen-text">
+              Читайте медленно. Возвращайтесь к хорошим историям.
+            </p>
+            <p class="type-preview__caption">
+              Так выбранный шрифт выглядит в заголовке макета.
+            </p>
+          </section>
+
+          <section class="type-body-sample" aria-labelledby="body-sample-title">
+            <p class="eyebrow" id="body-sample-title">Основной текст</p>
+            <p class="type-body-sample__lead">
+              Golos Text остаётся основным шрифтом интерфейса и описаний.
+            </p>
+            <p class="muted small">
+              Он спокойно читается в небольших размерах, поддерживает кириллицу
+              и не спорит с акцидентным шрифтом заголовка. Пара Literata или
+              Unbounded + Golos Text даёт контраст между характером и ясностью.
+            </p>
+          </section>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="btn-row">
+          <a class="btn btn--primary" href="layouts.html">Дальше: макеты</a>
+          <a class="btn btn--ghost" href="color.html">Назад к цвету</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer no-print">
+      <div class="footer-inner">
+        <span>Учебный интерактивный брендбук «Простор».</span>
+        <span>Настройки сохраняются только в этом браузере.</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
