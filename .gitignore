@@ -1,0 +1,38 @@
+# Референсы предыдущих практик — не часть сайта
+artifacts/
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+
+# Сгенерированные документы и скриншоты
+*.pdf
+*.zip
+tests/screens/
+tests/*.png
+
+# Переменные окружения и локальные секреты
+.env
+.env.*
+!.env.example
+
+# Зависимости и сборка (в проекте не используются, но на всякий случай)
+node_modules/
+dist/
+build/
+coverage/
