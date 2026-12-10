@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F5EFE4" />
+    <meta
+      name="description"
+      content="Палитры брендбука «Простор»: три готовых сочетания фона, текста и акцента с проверкой контраста."
+    />
+    <title>Простор — цвет</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Literata:wght@400;700&family=Unbounded:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/color.css" />
+    <script type="module" src="js/color.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Простор — на главную">
+          <span class="brand-mark" aria-hidden="true">П</span>
+          <span>Простор</span>
+        </a>
+        <nav class="site-nav" aria-label="Разделы брендбука">
+          <a href="index.html">Бриф</a>
+          <a href="color.html">Цвет</a>
+          <a href="typography.html">Типографика</a>
+          <a href="layouts.html">Макеты</a>
+          <a href="brandbook.html">Брендбук</a>
+        </nav>
+        <div class="header-actions">
+          <button class="btn btn--ghost btn--small" type="button" data-reset>
+            Сбросить демо
+          </button>
+        </div>
+      </div>
+      <div
+        class="notice"
+        id="storage-notice"
+        data-storage-notice
+        role="status"
+        aria-live="polite"
+        hidden
+      ></div>
+    </header>
+
+    <main class="page" id="main" tabindex="-1">
+      <section class="section-head" aria-labelledby="color-title">
+        <div>
+          <p class="eyebrow">02 · Цвет</p>
+          <h1 class="h2" id="color-title">Палитра бренда</h1>
+          <p class="lead">
+            Выберите готовое сочетание фона, текста и акцента. Оно сразу
+            применяется к примерам на этой странице, к постерам и к итоговому
+            брендбуку.
+          </p>
+        </div>
+        <p class="muted small color-head-note">
+          Выбор подписан названием и отметкой «Выбрано», а не только цветом.
+        </p>
+      </section>
+
+      <section class="section split" aria-labelledby="palette-list-title">
+        <div>
+          <div class="section-head section-head--compact">
+            <h2 class="h3" id="palette-list-title">Три характера</h2>
+            <span class="muted small">Контраст проверяется по WCAG</span>
+          </div>
+
+          <fieldset class="palette-fieldset">
+            <legend class="sr-only">Выберите палитру</legend>
+            <div class="palette-grid" id="palette-list">
+              <p class="muted">Загрузка палитр…</p>
+            </div>
+          </fieldset>
+
+          <div class="card color-note">
+            <h3 class="h3">Как читать контраст</h3>
+            <p class="muted small">
+              Для обычного текста нужен контраст не ниже 4.5:1 (AA), для
+              крупных заголовков — не ниже 3:1. Значение 7:1 и выше — уровень
+              AAA. Текст на акцентной плашке проверяется отдельно: у каждой
+              палитры свой цвет текста для кнопки.
+            </p>
+          </div>
+        </div>
+
+        <aside class="color-preview" aria-labelledby="color-preview-title">
+          <div class="color-preview__top">
+            <h2 class="h3" id="color-preview-title">Пример применения</h2>
+            <span class="pill" id="color-preview-palette">Бумага и тушь</span>
+          </div>
+
+          <div class="color-preview__surface">
+            <p class="eyebrow">Независимое издательство</p>
+            <p class="color-preview__name" id="color-preview-name">Простор</p>
+            <p class="color-preview__slogan" id="color-preview-slogan">
+              Опыт, который остается
+            </p>
+            <p class="color-preview__text">
+              Текст на фоне выбранной палитры. Проверьте, что его удобно читать
+              без напряжения, а акцент не спорит с основным содержанием.
+            </p>
+            <div class="btn-row color-preview__buttons">
+              <span class="btn btn--primary" aria-hidden="true"
+                >Купить книгу</span
+              >
+              <span class="btn btn--ghost" aria-hidden="true">Подробнее</span>
+            </div>
+            <div class="color-preview__accent">
+              <span>Акцентная плашка</span>
+              <span aria-hidden="true">↗</span>
+            </div>
+          </div>
+
+          <dl class="contrast-list">
+            <div>
+              <dt>Текст на фоне</dt>
+              <dd id="color-contrast">—</dd>
+            </div>
+            <div>
+              <dt>Текст на акценте</dt>
+              <dd id="color-accent-contrast">—</dd>
+            </div>
+          </dl>
+        </aside>
+      </section>
+
+      <section class="section">
+        <div class="btn-row">
+          <a class="btn btn--primary" href="typography.html"
+            >Дальше: типографика</a
+          >
+          <a class="btn btn--ghost" href="index.html">Назад к брифу</a>
+          <span class="sr-only" id="color-status" aria-live="polite"></span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer no-print">
+      <div class="footer-inner">
+        <span>Учебный интерактивный брендбук «Простор».</span>
+        <span>Настройки сохраняются только в этом браузере.</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
