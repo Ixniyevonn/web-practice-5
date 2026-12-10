@@ -293,3 +293,98 @@
 
 /* ---------- Печать ---------- */
 
+@page {
+  size: A4;
+  margin: 12mm;
+}
+
+@media print {
+  .page-brandbook {
+    background: #fff !important;
+  }
+
+  .brandbook {
+    max-width: none;
+  }
+
+  .bb-cover {
+    break-inside: avoid;
+    border: 1px solid #d8d2c7;
+    box-shadow: none;
+    padding: 10mm 12mm;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .bb-cover::before {
+    height: 4mm;
+  }
+
+  .bb-toolbar,
+  .bb-print-help {
+    display: none !important;
+  }
+
+  .bb-section {
+    margin-top: 12mm;
+    break-inside: avoid;
+  }
+
+  section[aria-labelledby='bb-layouts-title'] {
+    break-before: page;
+  }
+
+  .bb-section__head {
+    margin-bottom: 4mm;
+  }
+
+  .bb-facts div {
+    padding: 2.5mm 0;
+  }
+
+  .bb-swatches {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .bb-swatch__color {
+    height: 18mm;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .bb-specimen {
+    padding: 5mm;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .bb-layouts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7mm;
+  }
+
+  .bb-layout {
+    break-inside: avoid;
+  }
+
+  .poster,
+  .social-card {
+    max-width: none;
+    box-shadow: none;
+    border: 1px solid #d8d2c7;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .bb-doc-footer {
+    margin-top: 8mm;
+    padding-top: 3mm;
+    break-inside: avoid;
+  }
+
+  .bb-warning {
+    break-inside: avoid;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}
