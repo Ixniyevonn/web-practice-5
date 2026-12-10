@@ -166,6 +166,15 @@ export function initPage(render) {
   });
 
   render(state);
+
+  // Первый рендер уже с сохранённой темой. Только после него включаем
+  // CSS-переходы, чтобы при загрузке страницы не было вспышки смены темы.
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      document.documentElement.classList.add('theme-ready');
+    });
+  });
+
   return state;
 }
 

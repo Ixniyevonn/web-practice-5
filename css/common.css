@@ -21,6 +21,47 @@
   --radius-sm: 12px;
   --max: 1180px;
   --shadow: 0 24px 60px rgba(20, 16, 12, 0.14);
+  color-scheme: light;
+}
+
+/*
+ * Палитры и шрифты продублированы в CSS, чтобы js/theme-init.js мог
+ * применить сохранённую тему до первой отрисовки и без перехода.
+ * Значения должны совпадать с PALETTES и FONTS в js/state.js.
+ */
+:root[data-palette='paper'] {
+  --bg: #f5efe4;
+  --ink: #221e1a;
+  --accent: #a8462a;
+  --accent-ink: #fff8ef;
+  --danger: #a3261e;
+  color-scheme: light;
+}
+
+:root[data-palette='night'] {
+  --bg: #151b24;
+  --ink: #f3ecdd;
+  --accent: #e3a64c;
+  --accent-ink: #1b1408;
+  --danger: #ff9b8a;
+  color-scheme: dark;
+}
+
+:root[data-palette='field'] {
+  --bg: #e9ecd9;
+  --ink: #2a3226;
+  --accent: #5f7342;
+  --accent-ink: #f7f5e8;
+  --danger: #a3261e;
+  color-scheme: light;
+}
+
+:root[data-font='literata'] {
+  --display-font: 'Literata', 'PT Serif', Georgia, serif;
+}
+
+:root[data-font='unbounded'] {
+  --display-font: 'Unbounded', 'Arial Black', sans-serif;
 }
 
 @supports (color: color-mix(in srgb, black, white)) {
@@ -56,6 +97,17 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   transition: background-color 0.28s ease, color 0.28s ease;
+}
+
+/* Пока страница не готова, тема уже стоит, но переходы выключены. */
+html:not(.theme-ready) body {
+  transition: none;
+}
+
+html:not(.theme-ready) *,
+html:not(.theme-ready) *::before,
+html:not(.theme-ready) *::after {
+  transition-duration: 0s !important;
 }
 
 ::selection {
