@@ -67,23 +67,9 @@ function fitLayout(container) {
 
   let scale = 1;
   let attempts = 0;
-  const overflows = () => {
-    if (
-      frame.scrollHeight > frame.clientHeight + 1 ||
-      container.scrollHeight > container.clientHeight + 1
-    ) {
-      return true;
-    }
-
-    const textElements = container.querySelectorAll(
-      '.poster__title, .poster__slogan, .social__title, .social__slogan',
-    );
-    for (const element of textElements) {
-      if (element.scrollHeight > element.clientHeight + 1) return true;
-    }
-
-    return false;
-  };
+  const overflows = () =>
+    frame.scrollHeight > frame.clientHeight + 1 ||
+    container.scrollHeight > container.clientHeight + 1;
 
   while (overflows() && scale > 0.35 && attempts < 20) {
     scale = Math.max(0.35, scale - 0.04);
