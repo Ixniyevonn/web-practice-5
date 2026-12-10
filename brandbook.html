@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F5EFE4" />
+    <meta
+      name="description"
+      content="Итоговый брендбук «Простор»: бриф, палитра, типографика, постер и карточка для соцсетей с печатью в PDF."
+    />
+    <title>Брендбук «Простор»</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Literata:wght@400;700&family=Unbounded:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/layouts.css" />
+    <link rel="stylesheet" href="css/print.css" />
+    <script type="module" src="js/brandbook.js"></script>
+  </head>
+  <body class="page-brandbook">
+    <a class="skip-link" href="#main">К содержанию</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Простор — на главную">
+          <span class="brand-mark" aria-hidden="true">П</span>
+          <span>Простор</span>
+        </a>
+        <nav class="site-nav" aria-label="Разделы брендбука">
+          <a href="index.html">Бриф</a>
+          <a href="color.html">Цвет</a>
+          <a href="typography.html">Типографика</a>
+          <a href="layouts.html">Макеты</a>
+          <a href="brandbook.html">Брендбук</a>
+        </nav>
+        <div class="header-actions">
+          <button class="btn btn--ghost btn--small" type="button" data-reset>
+            Сбросить демо
+          </button>
+        </div>
+      </div>
+      <div
+        class="notice"
+        id="storage-notice"
+        data-storage-notice
+        role="status"
+        aria-live="polite"
+        hidden
+      ></div>
+    </header>
+
+    <main class="page brandbook" id="main" tabindex="-1">
+      <section class="bb-cover" aria-labelledby="bb-cover-name">
+        <div>
+          <p class="eyebrow">Итоговый брендбук</p>
+          <h1 class="bb-cover__title" id="bb-cover-name">Простор</h1>
+          <p class="bb-cover__slogan" id="bb-cover-slogan">
+            Опыт, который остается
+          </p>
+        </div>
+        <div class="bb-cover__meta">
+          <span id="bb-date">Учебная версия</span>
+          <span>Настройки только в этом браузере</span>
+        </div>
+      </section>
+
+      <div class="bb-toolbar no-print">
+        <button class="btn btn--primary" type="button" data-print>
+          Печать / PDF
+        </button>
+        <a class="btn btn--ghost" href="layouts.html">Вернуться к макетам</a>
+        <p class="muted small" id="bb-print-help">
+          В диалоге печати выберите «Сохранить как PDF». Навигация, кнопки и
+          подсказки в файл не попадут, а бриф и оба макета останутся
+          читаемыми.
+        </p>
+      </div>
+
+      <div class="bb-warning" id="bb-warning" role="alert" hidden></div>
+
+      <section class="bb-section" aria-labelledby="bb-brief-title">
+        <div class="bb-section__head">
+          <span class="bb-section__num" aria-hidden="true">01</span>
+          <h2 class="h2" id="bb-brief-title">Бриф</h2>
+        </div>
+        <dl class="bb-facts">
+          <div>
+            <dt>Название</dt>
+            <dd id="bb-name">Простор</dd>
+          </div>
+          <div>
+            <dt>Слоган</dt>
+            <dd id="bb-slogan">Опыт, который остается</dd>
+          </div>
+          <div>
+            <dt>Аудитория</dt>
+            <dd id="bb-audience">—</dd>
+          </div>
+          <div>
+            <dt>Цель</dt>
+            <dd id="bb-goal">—</dd>
+          </div>
+          <div>
+            <dt>Характер</dt>
+            <dd id="bb-character">—</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="bb-section" aria-labelledby="bb-color-title">
+        <div class="bb-section__head">
+          <span class="bb-section__num" aria-hidden="true">02</span>
+          <h2 class="h2" id="bb-color-title">Цвет</h2>
+        </div>
+        <div class="bb-color">
+          <div>
+            <p class="bb-label">Выбранная палитра</p>
+            <h3 class="h3" id="bb-palette-name">Бумага и тушь</h3>
+            <p class="muted small" id="bb-palette-contrast">—</p>
+          </div>
+          <div class="bb-swatches" id="bb-palette-swatches"></div>
+        </div>
+      </section>
+
+      <section class="bb-section" aria-labelledby="bb-type-title">
+        <div class="bb-section__head">
+          <span class="bb-section__num" aria-hidden="true">03</span>
+          <h2 class="h2" id="bb-type-title">Типографика</h2>
+        </div>
+        <div class="bb-type">
+          <div>
+            <p class="bb-label">Акцидентный шрифт</p>
+            <h3 class="h3" id="bb-font-name">Literata</h3>
+            <p class="muted small" id="bb-font-meta">—</p>
+          </div>
+          <div class="bb-specimen" id="bb-specimen">
+            Читайте медленно. Возвращайтесь к хорошим историям.
+          </div>
+        </div>
+      </section>
+
+      <section class="bb-section" aria-labelledby="bb-layouts-title">
+        <div class="bb-section__head">
+          <span class="bb-section__num" aria-hidden="true">04</span>
+          <h2 class="h2" id="bb-layouts-title">Макеты</h2>
+        </div>
+        <p class="bb-composition">
+          Выбранная композиция: <strong id="bb-composition">Тихая полоса</strong>
+        </p>
+        <div class="bb-layouts">
+          <article class="bb-layout" aria-labelledby="bb-poster-title">
+            <h3 class="bb-layout__title" id="bb-poster-title">Постер</h3>
+            <div
+              class="poster"
+              id="bb-poster"
+              role="img"
+              aria-label="Постер брендбука"
+            ></div>
+          </article>
+          <article class="bb-layout" aria-labelledby="bb-social-title">
+            <h3 class="bb-layout__title" id="bb-social-title">
+              Карточка для соцсетей
+            </h3>
+            <div
+              class="social-card"
+              id="bb-social"
+              role="img"
+              aria-label="Карточка для соцсетей"
+            ></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="bb-section bb-print-help no-print" aria-labelledby="bb-help-title">
+        <div class="bb-section__head">
+          <span class="bb-section__num" aria-hidden="true">05</span>
+          <h2 class="h2" id="bb-help-title">Как сохранить PDF</h2>
+        </div>
+        <ol class="bb-steps">
+          <li>Нажмите «Печать / PDF» или используйте сочетание Ctrl/Cmd + P.</li>
+          <li>В списке принтеров выберите «Сохранить как PDF».</li>
+          <li>Проверьте предпросмотр: бриф, цвет, шрифт и оба макета должны быть видны целиком.</li>
+          <li>Сохраните файл. Он останется на вашем компьютере.</li>
+        </ol>
+        <p class="muted small">
+          Сайт не отправляет данные на сервер. Черновик хранится только в
+          localStorage этого браузера, поэтому ссылка не переносит настройки
+          другому человеку.
+        </p>
+      </section>
+
+      <footer class="bb-doc-footer">
+        <span>Простор · интерактивный брендбук</span>
+        <span>Учебная версия. PDF создаётся средствами браузера.</span>
+      </footer>
+    </main>
+
+    <footer class="site-footer no-print">
+      <div class="footer-inner">
+        <span>Учебный интерактивный брендбук «Простор».</span>
+        <span>Настройки сохраняются только в этом браузере.</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
