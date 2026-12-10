@@ -459,6 +459,48 @@ try {
     `document.getElementById('color-preview-palette').textContent.trim() === 'Ночная читальня'`,
     'Цвет: подпись выбранной палитры не обновилась',
   );
+  await expectExpression(
+    page.client,
+    `document.querySelector('[data-demo-action="buy"]').tagName === 'BUTTON'`,
+    'Цвет: «Купить книгу» должна быть настоящей кнопкой',
+  );
+  await evaluate(
+    page.client,
+    `document.querySelector('[data-demo-action="buy"]').click()`,
+  );
+  await sleep(150);
+  await expectExpression(
+    page.client,
+    `document.getElementById('color-demo-dialog').open === true && document.getElementById('color-demo-title').textContent.includes('Покупка')`,
+    'Цвет: демо-диалог покупки не открылся',
+  );
+  await evaluate(
+    page.client,
+    `document.getElementById('color-demo-dialog').close()`,
+  );
+  await sleep(100);
+  await evaluate(
+    page.client,
+    `document.querySelector('[data-demo-action="details"]').click()`,
+  );
+  await sleep(150);
+  await expectExpression(
+    page.client,
+    `document.getElementById('color-demo-dialog').open === true && document.getElementById('color-demo-title').textContent.includes('Демонстрационный')`,
+    'Цвет: демо-диалог «Подробнее» не открылся',
+  );
+  await evaluate(
+    page.client,
+    `document.getElementById('color-demo-dialog').close()`,
+  );
+  await expectExpression(
+    page.client,
+    `(() => {
+      const accent = document.querySelector('.color-preview__accent');
+      return accent && !accent.matches('button, a') && !accent.textContent.includes('↗');
+    })()`,
+    'Цвет: акцентная плашка не должна выглядеть и вести себя как кнопка',
+  );
   const paletteLayoutBefore = await evaluate(
     page.client,
     `({

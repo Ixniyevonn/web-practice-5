@@ -110,14 +110,29 @@
               без напряжения, а акцент не спорит с основным содержанием.
             </p>
             <div class="btn-row color-preview__buttons">
-              <span class="btn btn--primary" aria-hidden="true"
-                >Купить книгу</span
+              <button
+                class="btn btn--primary"
+                type="button"
+                data-demo-action="buy"
               >
-              <span class="btn btn--ghost" aria-hidden="true">Подробнее</span>
+                Купить книгу
+              </button>
+              <button
+                class="btn btn--ghost"
+                type="button"
+                data-demo-action="details"
+              >
+                Подробнее
+              </button>
             </div>
-            <div class="color-preview__accent">
-              <span>Акцентная плашка</span>
-              <span aria-hidden="true">↗</span>
+            <p class="color-preview__note muted small">
+              Это пример: покупка и переходы в демо не подключены.
+            </p>
+            <div class="color-preview__accent" role="note">
+              <span class="color-preview__accent-label">Акцентная плашка</span>
+              <span class="color-preview__accent-note"
+                >Пример акцентной поверхности</span
+              >
             </div>
           </div>
 
@@ -151,6 +166,23 @@
         <span>Настройки сохраняются только в этом браузере.</span>
       </div>
     </footer>
+
+    <dialog
+      class="demo-dialog"
+      id="color-demo-dialog"
+      aria-labelledby="color-demo-title"
+      aria-describedby="color-demo-text"
+    >
+      <form method="dialog" class="demo-dialog__form">
+        <p class="eyebrow">Демонстрация</p>
+        <h2 class="h3" id="color-demo-title">Это учебный пример</h2>
+        <p class="muted" id="color-demo-text">
+          Кнопка показывает, как акцент и палитра работают в интерфейсе.
+          Настоящая покупка и переходы в демо не подключены.
+        </p>
+        <button class="btn btn--primary" value="close">Понятно</button>
+      </form>
+    </dialog>
 
     <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
   </body>

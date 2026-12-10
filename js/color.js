@@ -102,4 +102,34 @@ list?.addEventListener('change', (event) => {
   if (status) status.textContent = `Выбрана палитра «${palette.name}».`;
 });
 
+const demoDialog = document.getElementById('color-demo-dialog');
+const demoTitle = document.getElementById('color-demo-title');
+const demoText = document.getElementById('color-demo-text');
+const demoMessages = {
+  buy: {
+    title: 'Покупка в демо',
+    text: 'Это учебный пример брендбука. Настоящая покупка, корзина и оплата не подключены — кнопка показывает только оформление акцента.',
+  },
+  details: {
+    title: 'Демонстрационный переход',
+    text: 'Это пример оформления кнопки и ссылки в выбранной палитре. Настоящая страница книги в демо не открывается.',
+  },
+};
+
+for (const button of document.querySelectorAll('[data-demo-action]')) {
+  button.addEventListener('click', () => {
+    const message =
+      demoMessages[button.dataset.demoAction] || demoMessages.details;
+    if (demoTitle) demoTitle.textContent = message.title;
+    if (demoText) demoText.textContent = message.text;
+
+    if (demoDialog?.showModal) demoDialog.showModal();
+    else demoDialog?.setAttribute('open', '');
+  });
+}
+
+demoDialog?.addEventListener('click', (event) => {
+  if (event.target === demoDialog) demoDialog.close();
+});
+
 initPage(render);

@@ -186,19 +186,63 @@
 }
 
 .color-preview__buttons {
-  margin-bottom: 18px;
+  margin-bottom: 8px;
+}
+
+.color-preview__note {
+  margin: 0 0 18px;
 }
 
 .color-preview__accent {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
+  display: grid;
+  gap: 4px;
   padding: 14px 16px;
   border-radius: var(--radius-sm);
   background: var(--accent);
   color: var(--accent-ink);
-  font-weight: 600;
+}
+
+.color-preview__accent-label {
+  font-weight: 700;
+}
+
+.color-preview__accent-note {
+  font-size: 0.78rem;
+  opacity: 0.82;
+}
+
+.demo-dialog {
+  width: min(480px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  padding: 0;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.demo-dialog::backdrop {
+  background: rgba(10, 8, 6, 0.55);
+  backdrop-filter: blur(3px);
+}
+
+.demo-dialog__form {
+  display: grid;
+  gap: 12px;
+  padding: 24px;
+}
+
+.demo-dialog__form .eyebrow,
+.demo-dialog__form .h3,
+.demo-dialog__form p {
+  margin: 0;
+}
+
+.demo-dialog__form .btn {
+  justify-self: start;
+  margin-top: 4px;
 }
 
 .contrast-list {
@@ -245,6 +289,10 @@
   }
 
   .color-preview__surface {
+    padding: 18px;
+  }
+
+  .demo-dialog__form {
     padding: 18px;
   }
 }
