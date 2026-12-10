@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F5EFE4" />
+    <meta
+      name="description"
+      content="Постер и карточка для соцсетей брендбука «Простор»: две композиции на основе выбранных цвета и шрифта."
+    />
+    <title>Простор — макеты</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Literata:wght@400;700&family=Unbounded:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/layouts.css" />
+    <script type="module" src="js/layouts.js"></script>
+  </head>
+  <body class="page-layouts">
+    <a class="skip-link" href="#main">К содержанию</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Простор — на главную">
+          <span class="brand-mark" aria-hidden="true">П</span>
+          <span>Простор</span>
+        </a>
+        <nav class="site-nav" aria-label="Разделы брендбука">
+          <a href="index.html">Бриф</a>
+          <a href="color.html">Цвет</a>
+          <a href="typography.html">Типографика</a>
+          <a href="layouts.html">Макеты</a>
+          <a href="brandbook.html">Брендбук</a>
+        </nav>
+        <div class="header-actions">
+          <button class="btn btn--ghost btn--small" type="button" data-reset>
+            Сбросить демо
+          </button>
+        </div>
+      </div>
+      <div
+        class="notice"
+        id="storage-notice"
+        data-storage-notice
+        role="status"
+        aria-live="polite"
+        hidden
+      ></div>
+    </header>
+
+    <main class="page" id="main" tabindex="-1">
+      <section class="section-head" aria-labelledby="layouts-title">
+        <div>
+          <p class="eyebrow">04 · Макеты</p>
+          <h1 class="h2" id="layouts-title">Постер и карточка</h1>
+          <p class="lead">
+            Оба макета используют текущие название, слоган, палитру и шрифт.
+            Выберите одну из двух композиций — она сразу применится к постеру и
+            карточке для соцсетей.
+          </p>
+        </div>
+        <p class="muted small layouts-head-note">
+          Постер — А4, карточка — 4:5. Это учебные макеты, а не готовые файлы
+          для типографии.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="composition-title">
+        <div class="section-head section-head--compact">
+          <h2 class="h3" id="composition-title">Композиция</h2>
+          <span class="muted small">Выбор подписан, а не только показан цветом</span>
+        </div>
+        <fieldset class="composition-fieldset">
+          <legend class="sr-only">Выберите композицию макетов</legend>
+          <div class="composition-grid" id="composition-list">
+            <p class="muted">Загрузка композиций…</p>
+          </div>
+        </fieldset>
+        <p class="sr-only" id="layouts-status" aria-live="polite"></p>
+      </section>
+
+      <section class="section" aria-labelledby="preview-title">
+        <div class="section-head section-head--compact">
+          <h2 class="h3" id="preview-title">Предпросмотр</h2>
+          <span class="muted small" id="preview-summary"
+            >Композиция: Тихая полоса</span
+          >
+        </div>
+
+        <div class="layout-grid">
+          <article class="layout-preview" aria-labelledby="poster-title">
+            <div class="layout-preview__top">
+              <h3 class="h3" id="poster-title">Постер</h3>
+              <span class="muted small">А4 · 3:4</span>
+            </div>
+            <div
+              class="poster"
+              id="poster-preview"
+              role="img"
+              aria-label="Предпросмотр постера"
+            ></div>
+            <p class="layout-preview__caption">
+              Композиция: <span id="poster-composition">Тихая полоса</span>
+            </p>
+          </article>
+
+          <article class="layout-preview" aria-labelledby="social-title">
+            <div class="layout-preview__top">
+              <h3 class="h3" id="social-title">Карточка для соцсетей</h3>
+              <span class="muted small">4:5</span>
+            </div>
+            <div
+              class="social-card"
+              id="social-preview"
+              role="img"
+              aria-label="Предпросмотр карточки для соцсетей"
+            ></div>
+            <p class="layout-preview__caption">
+              Композиция: <span id="social-composition">Тихая полоса</span>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="btn-row">
+          <a class="btn btn--primary" href="brandbook.html"
+            >Собрать итоговый брендбук</a
+          >
+          <a class="btn btn--ghost" href="typography.html"
+            >Назад к типографике</a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer no-print">
+      <div class="footer-inner">
+        <span>Учебный интерактивный брендбук «Простор».</span>
+        <span>Настройки сохраняются только в этом браузере.</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
