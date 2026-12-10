@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F5EFE4" />
+    <meta
+      name="description"
+      content="Интерактивный учебный брендбук независимого издательства «Простор»: бриф, палитры, типографика, постер, карточка для соцсетей и печать в PDF."
+    />
+    <title>Простор — бриф и первый экран</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Literata:wght@400;700&family=Unbounded:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/common.css" />
+    <link rel="stylesheet" href="css/brief.css" />
+    <script type="module" src="js/brief.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">К содержанию</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Простор — на главную">
+          <span class="brand-mark" aria-hidden="true">П</span>
+          <span>Простор</span>
+        </a>
+        <nav class="site-nav" aria-label="Разделы брендбука">
+          <a href="index.html">Бриф</a>
+          <a href="color.html">Цвет</a>
+          <a href="typography.html">Типографика</a>
+          <a href="layouts.html">Макеты</a>
+          <a href="brandbook.html">Брендбук</a>
+        </nav>
+        <div class="header-actions">
+          <button class="btn btn--ghost btn--small" type="button" data-reset>
+            Сбросить демо
+          </button>
+        </div>
+      </div>
+      <div
+        class="notice"
+        id="storage-notice"
+        data-storage-notice
+        role="status"
+        aria-live="polite"
+        hidden
+      ></div>
+    </header>
+
+    <main class="page" id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-name">
+        <div>
+          <p class="eyebrow">Интерактивный брендбук</p>
+          <h1 class="display" id="hero-name">Простор</h1>
+          <p class="hero-slogan" id="hero-slogan">Опыт, который остается</p>
+          <p class="lead">
+            Соберите фирменный стиль независимого издательства: название,
+            слоган, цвет, шрифт, постер и карточку для соцсетей. Всё меняется
+            сразу, а итоговый брендбук можно сохранить в PDF через печать
+            браузера.
+          </p>
+          <div class="btn-row hero-actions">
+            <a class="btn btn--primary" href="color.html">Начать с цвета</a>
+            <a class="btn btn--ghost" href="brandbook.html">Открыть итог</a>
+          </div>
+        </div>
+
+        <aside class="brief-preview" aria-label="Предпросмотр бренда">
+          <div class="brief-preview__top">
+            <span class="eyebrow">Айдентика</span>
+            <span class="brief-preview__badge">Демо</span>
+          </div>
+          <p class="brief-preview__name" id="preview-name">Простор</p>
+          <p class="brief-preview__slogan" id="preview-slogan">
+            Опыт, который остается
+          </p>
+          <div class="brief-preview__meta">
+            <span id="preview-palette">Бумага и тушь</span>
+            <span aria-hidden="true">·</span>
+            <span id="preview-font">Literata</span>
+          </div>
+          <div class="brief-preview__chips" aria-hidden="true">
+            <span class="brief-chip" data-chip="bg"></span>
+            <span class="brief-chip" data-chip="text"></span>
+            <span class="brief-chip" data-chip="accent"></span>
+          </div>
+          <p class="brief-preview__character" id="preview-character">
+            тихий, тёплый, внимательный
+          </p>
+        </aside>
+      </section>
+
+      <section class="section" id="brief" aria-labelledby="brief-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">01 · Бриф</p>
+            <h2 class="h2" id="brief-title">Кто вы и для кого</h2>
+          </div>
+          <p class="muted small">
+            Поля сохраняются автоматически в этом браузере.
+          </p>
+        </div>
+
+        <form class="card form-grid brief-form" id="brief-form" novalidate>
+          <div class="brief-form__row">
+            <div class="field">
+              <div class="field-head">
+                <label for="brand-name">Название бренда</label>
+                <span class="field-counter" id="brand-name-count">0 / 60</span>
+              </div>
+              <input
+                id="brand-name"
+                name="name"
+                type="text"
+                maxlength="60"
+                autocomplete="organization"
+                required
+                aria-describedby="brand-name-hint brand-name-error"
+              />
+              <span class="field-hint" id="brand-name-hint"
+                >Как издательство называется на обложке и в макетах.</span
+              >
+              <span class="field-error" id="brand-name-error"></span>
+            </div>
+
+            <div class="field">
+              <div class="field-head">
+                <label for="brand-slogan">Слоган</label>
+                <span class="field-counter" id="brand-slogan-count">0 / 120</span>
+              </div>
+              <input
+                id="brand-slogan"
+                name="slogan"
+                type="text"
+                maxlength="120"
+                required
+                aria-describedby="brand-slogan-hint brand-slogan-error"
+              />
+              <span class="field-hint" id="brand-slogan-hint"
+                >Короткая фраза, которая задаёт характер бренда.</span
+              >
+              <span class="field-error" id="brand-slogan-error"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="brand-audience">Аудитория</label>
+            <input
+              id="brand-audience"
+              name="audience"
+              type="text"
+              maxlength="160"
+              required
+              aria-describedby="brand-audience-hint brand-audience-error"
+            />
+            <span class="field-hint" id="brand-audience-hint"
+              >Для кого издательство выпускает книги.</span
+            >
+            <span class="field-error" id="brand-audience-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="brand-goal">Цель бренда</label>
+            <textarea
+              id="brand-goal"
+              name="goal"
+              maxlength="160"
+              rows="4"
+              required
+              aria-describedby="brand-goal-hint brand-goal-error"
+            ></textarea>
+            <span class="field-hint" id="brand-goal-hint"
+              >Какую задачу решает бренд и что должен почувствовать читатель.</span
+            >
+            <span class="field-error" id="brand-goal-error"></span>
+          </div>
+
+          <div class="field">
+            <label for="brand-character">Характер бренда</label>
+            <input
+              id="brand-character"
+              name="character"
+              type="text"
+              maxlength="120"
+              required
+              aria-describedby="brand-character-hint brand-character-error"
+            />
+            <span class="field-hint" id="brand-character-hint"
+              >Три слова через запятую: например, тихий, тёплый, внимательный.</span
+            >
+            <span class="field-error" id="brand-character-error"></span>
+          </div>
+
+          <div class="btn-row brief-form__actions">
+            <button class="btn btn--primary" type="submit">
+              Сохранить бриф
+            </button>
+            <a class="btn btn--ghost" href="color.html">Дальше: цвет</a>
+            <span class="sr-only" id="brief-status" aria-live="polite"></span>
+          </div>
+        </form>
+      </section>
+
+      <section class="section" aria-labelledby="route-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Маршрут</p>
+            <h2 class="h2" id="route-title">От брифа до PDF</h2>
+          </div>
+          <p class="muted small">
+            Четыре шага, один общий черновик и один итоговый документ.
+          </p>
+        </div>
+
+        <div class="route-grid route-grid--four">
+          <a class="route-card" href="color.html">
+            <span class="route-card__number">02</span>
+            <span class="h3">Цвет</span>
+            <span class="muted small"
+              >Три палитры с проверкой контраста и живыми примерами.</span
+            >
+          </a>
+          <a class="route-card" href="typography.html">
+            <span class="route-card__number">03</span>
+            <span class="h3">Типографика</span>
+            <span class="muted small"
+              >Два шрифта с кириллицей, размер, насыщенность и своя фраза.</span
+            >
+          </a>
+          <a class="route-card" href="layouts.html">
+            <span class="route-card__number">04</span>
+            <span class="h3">Макеты</span>
+            <span class="muted small"
+              >Постер и карточка для соцсетей в двух композициях.</span
+            >
+          </a>
+          <a class="route-card" href="brandbook.html">
+            <span class="route-card__number">05</span>
+            <span class="h3">Брендбук</span>
+            <span class="muted small"
+              >Бриф, цвет, шрифт, оба макета и печать в PDF.</span
+            >
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer no-print">
+      <div class="footer-inner">
+        <span>Учебный интерактивный брендбук «Простор».</span>
+        <span>Настройки сохраняются только в этом браузере.</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  </body>
+</html>
