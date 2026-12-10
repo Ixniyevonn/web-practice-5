@@ -31,7 +31,7 @@ function buildCompositions(state) {
         />
         <span class="composition-card__head">
           <span class="composition-card__name">${escapeHtml(layout.name)}</span>
-          <span class="composition-card__selected" data-selected hidden>✓ Выбрано</span>
+          <span class="composition-card__selected" data-selected>✓ Выбрано</span>
         </span>
         <span class="composition-card__diagram" aria-hidden="true">
           <i></i><i></i><i></i>
@@ -50,8 +50,6 @@ function updateCompositionSelection(state) {
     const selected = input && input.value === state.layoutId;
     if (input) input.checked = selected;
     card.classList.toggle('is-selected', Boolean(selected));
-    const badge = card.querySelector('[data-selected]');
-    if (badge) badge.hidden = !selected;
   }
 }
 

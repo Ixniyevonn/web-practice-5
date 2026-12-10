@@ -39,7 +39,7 @@ function buildFontCards(state) {
         />
         <span class="font-card__head">
           <span class="font-card__name">${escapeHtml(font.name)}</span>
-          <span class="font-card__selected" data-selected hidden>✓ Выбрано</span>
+          <span class="font-card__selected" data-selected>✓ Выбрано</span>
         </span>
         <span class="font-card__sample" style="font-family: ${font.stack}">
           Аа Бб Вв
@@ -59,8 +59,6 @@ function updateFontSelection(state) {
     const selected = input && input.value === state.fontId;
     if (input) input.checked = selected;
     card.classList.toggle('is-selected', Boolean(selected));
-    const badge = card.querySelector('[data-selected]');
-    if (badge) badge.hidden = !selected;
   }
 }
 

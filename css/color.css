@@ -30,12 +30,10 @@
   border-radius: var(--radius);
   background: var(--surface);
   cursor: pointer;
-  transition: border-color 0.18s ease, background-color 0.18s ease,
-    transform 0.18s ease;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
 }
 
 .palette-card:hover {
-  transform: translateY(-1px);
   border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
 }
 
@@ -79,6 +77,11 @@
   font-size: 0.7rem;
   font-weight: 700;
   white-space: nowrap;
+  visibility: hidden;
+}
+
+.palette-card.is-selected .palette-card__selected {
+  visibility: visible;
 }
 
 .palette-card__swatches {

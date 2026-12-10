@@ -77,6 +77,11 @@
   font-size: 0.68rem;
   font-weight: 700;
   white-space: nowrap;
+  visibility: hidden;
+}
+
+.font-card.is-selected .font-card__selected {
+  visibility: visible;
 }
 
 .font-card__sample {

@@ -32,7 +32,7 @@ function buildCards(state) {
         />
         <span class="palette-card__head">
           <span class="palette-card__name">${escapeHtml(palette.name)}</span>
-          <span class="palette-card__selected" data-selected hidden>✓ Выбрано</span>
+          <span class="palette-card__selected" data-selected>✓ Выбрано</span>
         </span>
         <span class="palette-card__swatches" aria-hidden="true">
           <span style="background: ${palette.bg}"></span>
@@ -57,8 +57,6 @@ function updateSelection(state) {
     const selected = input && input.value === state.paletteId;
     if (input) input.checked = selected;
     card.classList.toggle('is-selected', Boolean(selected));
-    const badge = card.querySelector('[data-selected]');
-    if (badge) badge.hidden = !selected;
   }
 }
 
