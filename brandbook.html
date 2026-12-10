@@ -69,15 +69,17 @@
       </section>
 
       <div class="bb-toolbar no-print">
-        <button class="btn btn--primary" type="button" data-print>
-          Печать / PDF
-        </button>
-        <a class="btn btn--ghost" href="layouts.html">Вернуться к макетам</a>
-        <p class="muted small" id="bb-print-help">
+        <p class="muted small bb-toolbar__help" id="bb-print-help">
           В диалоге печати выберите «Сохранить как PDF». Навигация, кнопки и
           подсказки в файл не попадут, а бриф и оба макета останутся
           читаемыми.
         </p>
+        <div class="bb-toolbar__actions">
+          <a class="btn btn--ghost" href="layouts.html">Вернуться к макетам</a>
+          <button class="btn btn--primary" type="button" data-print>
+            Печать / PDF
+          </button>
+        </div>
       </div>
 
       <div class="bb-warning" id="bb-warning" role="alert" hidden></div>

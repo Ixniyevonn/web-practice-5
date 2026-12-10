@@ -732,6 +732,17 @@ try {
   await expectNoHorizontalOverflow(page.client, 'Брендбук', 360);
   await expectNoHorizontalOverflow(page.client, 'Брендбук', 640);
   await expectNoHorizontalOverflow(page.client, 'Брендбук', 1280);
+  await viewport(page.client, 1280, 900);
+  await expectExpression(
+    page.client,
+    `(() => {
+      const help = document.getElementById('bb-print-help').getBoundingClientRect();
+      const button = document.querySelector('[data-print]').getBoundingClientRect();
+      return button.left >= help.right - 1 && button.top < help.bottom;
+    })()`,
+    'Брендбук: кнопка печати должна находиться справа от инструкции',
+  );
+  await clearViewport(page.client);
 
   await page.client.send('Emulation.setEmulatedMedia', { media: 'print' });
   await sleep(200);
